@@ -60,6 +60,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 
 ## Delivery, e-commerce and cash registers
 
+- [Nova Poshta](https://mcp.novapost.com/mcp) 🏢 ☁️ - Nova Poshta for the signed-in customer: branches and parcel lockers, delivery cost and timing, tracking, labels and other PDFs, payment links, creating and deleting shipments, in Ukraine and abroad (15 tools, OAuth). Creating and deleting shipments waits for your confirmation. Endpoint `https://mcp.novapost.com/mcp`.
 - [nova-poshta-mcp](https://github.com/semantykaAI/nova-poshta-mcp) 🏠 - Nova Poshta API 2.0 behind OAuth, self-deployed to Cloudflare Workers: cities, branches, tracking.
 - [novaposhta-mcp](https://github.com/myradostudio/novaposhta-mcp) 🏠 - Read-only Nova Poshta: tracking, branches, lockers, delivery estimates.
 - [carrier-api](https://github.com/shopanaio/carrier-api) 🏠 - Typed Nova Poshta API client with an MCP server.

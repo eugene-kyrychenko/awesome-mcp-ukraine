@@ -60,6 +60,7 @@
 
 ## Доставка, e-commerce і каси
 
+- [Нова пошта](https://mcp.novapost.com/mcp) 🏢 ☁️ - Нова пошта для вашого акаунта клієнта: відділення й поштомати, вартість і терміни доставки, трекінг, наклейки та інші PDF, посилання на оплату, створення й видалення відправлень, в Україні та за кордон (15 інструментів, OAuth). Створення й видалення відправлень — лише після вашого підтвердження. Адреса `https://mcp.novapost.com/mcp`.
 - [nova-poshta-mcp](https://github.com/semantykaAI/nova-poshta-mcp) 🏠 - API Нової пошти 2.0 за OAuth, розгортається на власному Cloudflare Workers: міста, відділення, трекінг.
 - [novaposhta-mcp](https://github.com/myradostudio/novaposhta-mcp) 🏠 - Нова пошта, лише читання: трекінг, відділення, поштомати, терміни доставки.
 - [carrier-api](https://github.com/shopanaio/carrier-api) 🏠 - Типізований клієнт API Нової пошти з MCP-сервером.
