@@ -159,6 +159,7 @@
 
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Найбільший світовий список.
 - [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - Лише віддалені сервери.
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) - Сервери з відкритим кодом, згруповані за тим, до чого вони дають доступ AI-клієнту.
 - [chernivtsijs/made-in-ukraine](https://github.com/chernivtsijs/made-in-ukraine) - Open source від українських розробників.
 - [grem11n/awesome-it-communities-ua](https://github.com/grem11n/awesome-it-communities-ua) - Українські IT-спільноти.
 

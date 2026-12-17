@@ -159,6 +159,7 @@ Services that had no public MCP server on GitHub or in the [official MCP Registr
 
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - The largest global list.
 - [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - Hosted servers only.
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) - Open-source servers grouped by what they give an AI client access to.
 - [chernivtsijs/made-in-ukraine](https://github.com/chernivtsijs/made-in-ukraine) - Open source made by Ukrainian developers.
 - [grem11n/awesome-it-communities-ua](https://github.com/grem11n/awesome-it-communities-ua) - Ukrainian IT communities.
 
