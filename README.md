@@ -131,6 +131,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [ua-slang-mcp](https://github.com/ChuprinaDaria/ua-slang-mcp) 🏠 - Modern Ukrainian internet language.
 - [promin-tts](https://github.com/Karnemorkon/promin-tts) 🏠 - Native Ukrainian text-to-speech (Rust, ONNX), Wyoming and MCP.
 - [dUAbby](https://github.com/potribsale/duabby-claude-plugins) 🏢 ☁️ - AI dubbing and text-to-speech in Ukrainian and five other languages, as a Claude Code plugin. Paid credits.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Transport
 
