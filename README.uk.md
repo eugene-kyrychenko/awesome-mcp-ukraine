@@ -113,6 +113,7 @@
 - [mcp-ukrainian-law](https://github.com/Merit-Legal/mcp-ukrainian-law) 🏢 ☁️ - Merit: законодавство на будь-яку дату, практика Верховного Суду, реєстри компаній, податкові та професійні реєстри. Адреса `https://law.merit.legal/mcp`.
 - [ua-case-assistant](https://github.com/nycruslan/ua-case-assistant) 🏠 - Навички для Claude та MCP-сервер над data.rada і джерелами Верховного Суду.
 - [court-decisions-mcp](https://github.com/Ukraine-Territorial-MCP/court-decisions-mcp) ☁️ 🏠 - Експериментальний: метадані свіжих судових рішень із відкритих даних ЄДРСР.
+- [Motyv](https://motyv.ai/mcp-dlya-yurystiv/) 🏢 ☁️ - Позиції Верховного Суду й апеляції з дослівними цитатами, судові рішення всіх інстанцій, законодавство, практика ЄСПЛ, профілі суддів і перевірка контрагентів (OAuth). Адреса `https://mcp.motyv.ai/mcp`.
 
 ## Компанії та страхування
 

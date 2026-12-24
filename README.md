@@ -113,6 +113,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [mcp-ukrainian-law](https://github.com/Merit-Legal/mcp-ukrainian-law) 🏢 ☁️ - Merit: legislation as of any date, Supreme Court practice, company, tax and professional registers. Endpoint `https://law.merit.legal/mcp`.
 - [ua-case-assistant](https://github.com/nycruslan/ua-case-assistant) 🏠 - Claude skills plus an MCP server over data.rada and Supreme Court sources.
 - [court-decisions-mcp](https://github.com/Ukraine-Territorial-MCP/court-decisions-mcp) ☁️ 🏠 - Experimental: metadata of recent court decisions from the EDRSR open data.
+- [Motyv](https://motyv.ai/en/mcp/) 🏢 ☁️ - Supreme Court and appellate positions with verbatim quotes, court decisions of all instances, legislation, ECHR case law, judge profiles and company checks (OAuth). Endpoint `https://mcp.motyv.ai/mcp`.
 
 ## Companies and insurance
 
