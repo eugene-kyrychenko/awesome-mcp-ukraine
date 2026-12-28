@@ -74,7 +74,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [carrier-api](https://github.com/shopanaio/carrier-api) 🏠 - Typed Nova Poshta API client with an MCP server.
 - [ukrposhta-mcp-server](https://github.com/narkov/ukrposhta-mcp-server) 🏠 - Ukrposhta: tracking, addresses, labels, post offices.
 - [ua-mcp](https://github.com/btw-hash/ua-mcp) 🏠 - Nova Poshta, Ukrposhta and monobank in seven read-only, task-level tools.
-- [FOPilot](https://github.com/WinTende/fopilot-mcp) 🏢 ☁️ - Nova Poshta, Prom, Rozetka, Checkbox and monobank for Ukrainian online sellers (FOP). Free plan, sign-in required. Endpoint `https://fopilot.com.ua/mcp`.
+- [OkShef](https://github.com/WinTende/okshef-mcp) 🏢 ☁️ - Formerly FOPilot. Nova Poshta, Prom, Rozetka, Horoshop, KeyCRM, Checkbox and monobank for Ukrainian online sellers (FOP). Free plan, sign-in required. Endpoint `https://okshef.com/mcp`.
 - [horoshop-mcp (ecomkit)](https://github.com/ecomkit-com-ua/horoshop-mcp) 🏠 - Horoshop store API: orders, catalog, customers, webhooks.
 - [horoshop-mcp (IgorShutko)](https://github.com/IgorShutko/horoshop-mcp) 🏠 - Horoshop API and admin panel for store owners.
 - [keycrm-mcp (IvanKlymenko)](https://github.com/IvanKlymenko/keycrm-mcp) 🏠 - KeyCRM: products, stock, orders, customers, pipelines.

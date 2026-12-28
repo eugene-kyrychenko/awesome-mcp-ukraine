@@ -74,7 +74,7 @@
 - [carrier-api](https://github.com/shopanaio/carrier-api) 🏠 - Типізований клієнт API Нової пошти з MCP-сервером.
 - [ukrposhta-mcp-server](https://github.com/narkov/ukrposhta-mcp-server) 🏠 - Укрпошта: трекінг, адреси, наклейки, відділення.
 - [ua-mcp](https://github.com/btw-hash/ua-mcp) 🏠 - Нова пошта, Укрпошта і monobank у семи інструментах лише для читання.
-- [FOPilot](https://github.com/WinTende/fopilot-mcp) 🏢 ☁️ - Нова пошта, Prom, Rozetka, Checkbox і monobank для ФОПів, які продають онлайн. Є безкоштовний план, потрібен вхід. Адреса `https://fopilot.com.ua/mcp`.
+- [OkShef](https://github.com/WinTende/okshef-mcp) 🏢 ☁️ - Раніше FOPilot. Нова пошта, Prom, Rozetka, Хорошоп, KeyCRM, Checkbox і monobank для ФОПів, які продають онлайн. Є безкоштовний план, потрібен вхід. Адреса `https://okshef.com/mcp`.
 - [horoshop-mcp (ecomkit)](https://github.com/ecomkit-com-ua/horoshop-mcp) 🏠 - API магазину на Хорошопі: замовлення, каталог, покупці, вебхуки.
 - [horoshop-mcp (IgorShutko)](https://github.com/IgorShutko/horoshop-mcp) 🏠 - API та адмінка Хорошопу для власників магазинів.
 - [keycrm-mcp (IvanKlymenko)](https://github.com/IvanKlymenko/keycrm-mcp) 🏠 - KeyCRM: товари, залишки, замовлення, покупці, воронки.
