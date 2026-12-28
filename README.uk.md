@@ -43,7 +43,7 @@
 - [mono-ecom](https://dev.ua/news/monobank-zapustyv-vlasnyi-mcp-konektor-1792234620) 🏢 ☁️ - Конектор monobank для monomarket і monobazar: пошук і порівняння товарів, кошик, оголошення. Адреса `https://ai.monoecom.tech/mcp`.
 - [Стейки Карпат](https://mcp.karpatysteaks.com/) 🏢 ☁️ - Магазин крафтового м'яса: каталог із цінами й наявністю, доставка, заявки на замовлення, які підтверджує менеджер. Акаунт не потрібен.
 - [pereplata-mcp](https://github.com/tikhonovd1981/pereplata-mcp) 🏢 ☁️ - Щоденні ціни на продукти у 22 мережах супермаркетів. Адреса `https://pereplata.com.ua/mcp`.
-- [atb-mcp](https://github.com/ArturLys/atb-mcp) 🏠 - АТБ: пошук, порівняння ціни за одиницю, акції, кошик і слоти самовивозу.
+- [atb-mcp](https://github.com/ArturLys/atb-mcp) 🏠 - АТБ: ціни й залишки в обраному магазині, порівняння ціни за одиницю, акції, список під бюджет, заміни, кошик, обране й самовивіз. Пошук і ціни працюють без акаунта.
 - [silpo-mcp](https://github.com/imunproductive/silpo-mcp) 🏠 - Сервер спільноти для silpo.ua, з'явився раніше за офіційний.
 - [rozetka-mcp](https://github.com/joshua-light/rozetka-mcp) 🏠 - Пошук у каталозі Rozetka, лише читання.
 - [autoria-mcp](https://github.com/yevhen-kalyna/autoria-mcp) 🏠 - Маркетплейс вживаних авто AUTO.RIA: пошук, перегляд оголошень, середні ціни. Потрібен API-ключ.

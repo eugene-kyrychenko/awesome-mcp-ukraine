@@ -43,7 +43,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [mono-ecom](https://dev.ua/news/monobank-zapustyv-vlasnyi-mcp-konektor-1792234620) 🏢 ☁️ - monobank's connector for monomarket and monobazar: search and compare products, manage the cart and listings. Endpoint `https://ai.monoecom.tech/mcp`.
 - [Karpaty Steaks](https://mcp.karpatysteaks.com/) 🏢 ☁️ - Craft-meat shop: catalog with prices and stock, delivery info, order requests confirmed by a manager. No account needed.
 - [pereplata-mcp](https://github.com/tikhonovd1981/pereplata-mcp) 🏢 ☁️ - Daily grocery prices across 22 Ukrainian supermarket chains. Endpoint `https://pereplata.com.ua/mcp`.
-- [atb-mcp](https://github.com/ArturLys/atb-mcp) 🏠 - ATB Market search, unit-price comparison, promos, cart and pickup slots.
+- [atb-mcp](https://github.com/ArturLys/atb-mcp) 🏠 - ATB Market: prices and stock in a chosen shop, unit-price comparison, promos, shopping lists fitted to a budget, substitutes, cart, favourites and pickup orders. Search and prices need no account.
 - [silpo-mcp](https://github.com/imunproductive/silpo-mcp) 🏠 - Community silpo.ua server, predates the official one.
 - [rozetka-mcp](https://github.com/joshua-light/rozetka-mcp) 🏠 - Read-only Rozetka catalog search.
 - [autoria-mcp](https://github.com/yevhen-kalyna/autoria-mcp) 🏠 - AUTO.RIA used-car marketplace: search, listing lookup, average prices. Needs an API key.
