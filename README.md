@@ -4,6 +4,8 @@
 
 Ukrainian banks, shops, registries and courts now have MCP servers, but the big global lists carry almost none of them. This list collects them in one place, so Claude, ChatGPT, Cursor and other MCP clients can work with Ukraine.
 
+⭐ If the list saved you a search, star the repo: it helps others find it.
+
 English | [Українська](README.uk.md)
 
 **Legend**
